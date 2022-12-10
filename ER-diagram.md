@@ -1,1 +1,1 @@
-![ER_диаграмма drawio](https://user-images.githubusercontent.com/111284171/206801868-d3a64ae4-0275-4207-8e01-3754801aaa15.png)
+![ER_диаграмма](https://user-images.githubusercontent.com/111284171/206872529-91902caf-1aa3-4312-9cac-7c5a2698824e.png)
